@@ -18,3 +18,5 @@ Reference Error. A reference error occurs whenever Javascript attempts to use a 
 Type Error.  A type error is when something is used in the wrong category. An example of a type error would be treating a number as a normal text. Creating a variable called "age" = 19 and trying to use "age.toLowerCase(); would give you a type error as ".toLowerCase" is used for text and not numbers.
 
 Lastly, a logic error. A logic error is less on the computer side and more on the person. It happens when the code runs but gives a wrong answer or output. An example could be, you set a score to 55, using an if statement such as "if (score > 65) { console.log("You've passed the class!"); } this code would not run because the condition would only run if 55 is greater than 65.
+
+Key takeaways I would take from this lesson is that when it comes to errors, look and double check your code so you can identify these errors as they can easily throw you off, it is also the best way to effectively write your code especially if you are in a time crunch.
